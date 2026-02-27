@@ -41,14 +41,3 @@ const urls = [
   console.log(`Grand Total: ${grandTotal}`);
   await browser.close();
 })();
-```
-
-Click **Commit new file**.
-
----
-
-### Step 4: Create the GitHub Actions Workflow
-
-Click **Add file → Create new file**, and name it exactly:
-```
-.github/workflows/scrape.yml
